@@ -1,0 +1,21 @@
+/* *{
+    margin: 0px;
+    padding: 0px;
+}
+
+.main{
+    background-color: purple;
+    
+}
+
+.main-t{
+    text-decoration:none;
+    color: aliceblue;
+    list-style:none;
+    font-size: xx-large;
+}
+.main ul {
+    display: flex;
+    gap: 80px;
+    padding: 15;
+} */

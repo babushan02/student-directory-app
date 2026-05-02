@@ -1,0 +1,16 @@
+.card{
+  background-color: rgb(42, 226, 226);
+  width: 200px;
+  text-align: center;
+  align-content: center;
+  border: 2px black solid;
+  border-radius: 3px;
+  font-family: sans-serif;
+  margin: 15px;
+  padding: 5px;
+  display: inline-block;
+}
+.card img{
+  width: 190px;
+
+}

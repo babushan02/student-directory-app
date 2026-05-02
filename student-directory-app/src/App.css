@@ -1,0 +1,167 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  /* background-color: #F0F2F8; */
+}
+.center {
+  max-width: 80%;
+  margin: auto;
+}
+.nav {
+  background-color: #6340e8;
+  padding: 12px;
+  display: flex;
+  justify-content: space-between;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 12px 80px;
+  align-items: center;
+}
+
+.page {
+  display: flex;
+  gap: 40px;
+}
+
+.nav ul li {
+  list-style: none;
+}
+.page li a {
+  /* background-color: #946EF0; */
+  padding: 5px;
+  border-radius: 5px;
+  text-decoration: none;
+  color: white;
+}
+.page li a:hover {
+  background-color: #946ef0;
+}
+.nav-head {
+  font-weight: bolder;
+}
+
+/* Home */
+.container{
+  margin: 0px 160px;
+}
+
+body {
+  background-color: #f0f2f8;
+  height: 100vh;
+  display: grid;
+}
+
+.s-d {
+  margin-top: 20px;
+  margin-bottom: 10px;
+
+}
+.s-d h4 {
+  color: gray;
+}
+.bar{
+  display: flex;
+  justify-content: space-between;
+}
+/* .button{
+  display: flex;
+} */
+#search{
+  width: 800px;
+  border:none;
+  box-shadow: 0 0 5px gray;
+  padding :10px;
+  border-radius: 8px;
+}
+.btn-all,.btn-en,.btn-alu{
+  padding: 10px 15px;
+  background-color: white ;
+  border:none;
+  box-shadow: 0 0 5px gray;
+  border-radius: 5px;
+  margin-left: 20px;
+  color: gray;
+  font-weight: bold;
+  cursor: pointer;
+
+}
+.btn-alu{
+  margin-right: 60px;
+}
+.btn-alu a:hover{
+  background-color:red ;
+
+}
+.card {
+  margin-top: 30px;
+  border: 2px solid black;
+  width: 230px;
+  height: 150px;
+  padding: 20px 20px;
+  background-color: #ffffff;
+  color: gray;
+  margin-right: 30px;
+  margin-bottom: 5px;
+  border-radius: 12px;
+  border: none;
+  box-shadow: 0 0 5px gray;
+}
+.enroll {
+  color: #246548;
+  background-color: #d1fae5;
+  display: inline;
+  font-size: small;
+  font-weight: bold;
+  padding: 3px 5px;
+  padding-left: 5px;
+  border-radius: 5px;
+}
+.alumini {
+  color: #303231;
+  background-color: #1c1e1d18;
+  display: inline;
+  font-size: small;
+  font-weight: bold;
+  padding: 3px 5px;
+  padding-left: 5px;
+  border-radius: 5px;
+}
+.student-name {
+  margin-top: 15px;
+  font-weight: bolder;
+  margin-bottom: 8px;
+  color: black;
+}
+
+.age,
+.course,
+.id {
+  font-size: smaller;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+.btn {
+  width: 100%;
+  background-color: #4f46e5;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-weight: bold;
+  padding: 8px 0;
+  cursor: pointer;
+}
+
+.card-list {
+  list-style: none;
+}
+
+.card-list {
+  display: flex;
+  flex-wrap: wrap;
+}
+.footer{
+position: fixed;
+bottom: 0;
+width: 100%;
+}
